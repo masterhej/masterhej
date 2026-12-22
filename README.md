@@ -12,7 +12,7 @@
     <td valign="middle"><strong><a href="https://github.com/masterhej/spamsheriff">SpamSheriff</a></strong> <sub>EMAIL ABUSE REPORTING</sub><br>Trace suspicious email to the sending network and prepare a redacted abuse report.</td>
   </tr>
   <tr>
-    <td width="192" align="center" valign="middle"><a href="https://github.com/masterhej/cybercenter"><kbd>CYBERCENTER</kbd><br><sub>CPU · RADAR · ORBITS</sub></a></td>
+    <td width="192" align="center" valign="middle"><a href="https://github.com/masterhej/cybercenter"><img src="https://raw.githubusercontent.com/masterhej/cybercenter/main/docs/shot-control-wall.png" width="168" alt="Cybercenter Home control wall"></a></td>
     <td valign="middle"><strong><a href="https://github.com/masterhej/cybercenter">Cybercenter</a></strong> <sub>TERMINAL DASHBOARD</sub><br>A HiDPI terminal control wall for system telemetry, weather radar, and orbital tracking.</td>
   </tr>
   <tr>
