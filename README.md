@@ -1,6 +1,6 @@
 <table>
   <tr>
-    <td width="192" align="center" valign="middle"><a href="https://shadowfrag.com/"><img src="https://ds9.dynostatic.com/media.php?id=01M5RNCA6N10X1JWQKX3ZFGJNN&amp;revision=1" width="168" alt="Shadowfrag wordmark"></a></td>
+    <td width="192" align="center" valign="middle"><a href="https://shadowfrag.com/"><img src="assets/shadowfrag-showcase.png" width="168" alt="Shadowfrag gameplay with blue and purple fighters and glowing pink stars"></a></td>
     <td valign="middle"><strong><a href="https://shadowfrag.com/">Shadowfrag</a></strong> <sub>GAME</sub><br>A ninja movement FPS with fast arena multiplayer and a solo campaign.</td>
   </tr>
   <tr>
